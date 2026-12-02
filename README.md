@@ -1,15 +1,15 @@
 # 🛰️ Orbital Telemetry & Deep Space Canary
 > Autonomous daily probe archiving NASA cosmic imagery and global network infrastructure telemetry.
-**Last Sync:** `2026-11-30 17:34 UTC` • **Status:** `OPERATIONAL` • **Average Latency:** `16.72 ms`
+**Last Sync:** `2026-12-02 00:33 UTC` • **Status:** `OPERATIONAL` • **Average Latency:** `9.82 ms`
 ---
-## 🌌 Cosmic Observation: NASA Science
-*Catalog Date: 2026-11-30* | *Credits: NASA / Public Domain*
+## 🌌 Cosmic Observation: Cosmic Observation Offline
+*Catalog Date: 2026-12-02* | *Credits: Deep Space Archive*
 
 <div align="center">
-  <img src="https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png" width="100%" alt="NASA Science" style="border-radius: 8px;" />
+  <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=1200" width="100%" alt="Cosmic Observation Offline" style="border-radius: 8px;" />
 </div>
 
-> Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space
+> NASA APOD API was temporarily unavailable during probe execution.
 
 ---
 ## 📡 Global Backbone Latency Canary
@@ -17,13 +17,13 @@
 ```text
 ENDPOINT TARGET        | HOST             | LATENCY    | TELEMETRY  | STATUS
 ───────────────────────────────────────────────────────────────────────────
-Cloudflare DNS         | 1.1.1.1          |   6.52 ms | █░░░░░░░░░ | ONLINE
-Google DNS             | 8.8.8.8          |   6.04 ms | █░░░░░░░░░ | ONLINE
-Quad9 DNS              | 9.9.9.9          |  11.61 ms | █░░░░░░░░░ | ONLINE
-GitHub Core            | github.com       |  22.80 ms | █░░░░░░░░░ | ONLINE
-AWS Cloud              | aws.amazon.com   |  36.64 ms | ██░░░░░░░░ | ONLINE
+Cloudflare DNS         | 1.1.1.1          |   1.89 ms | █░░░░░░░░░ | ONLINE
+Google DNS             | 8.8.8.8          |   1.72 ms | █░░░░░░░░░ | ONLINE
+Quad9 DNS              | 9.9.9.9          |   8.95 ms | █░░░░░░░░░ | ONLINE
+GitHub Core            | github.com       |  19.94 ms | █░░░░░░░░░ | ONLINE
+AWS Cloud              | aws.amazon.com   |  16.60 ms | █░░░░░░░░░ | ONLINE
 ───────────────────────────────────────────────────────────────────────────
-Probe Execution: GitHub Actions Runner (Ubuntu) • Average RTT: 16.72 ms
+Probe Execution: GitHub Actions Runner (Ubuntu) • Average RTT: 9.82 ms
 ```
 
 ---
