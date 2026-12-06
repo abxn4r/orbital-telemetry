@@ -1,9 +1,9 @@
 # 🛰️ Orbital Telemetry & Deep Space Canary
 > Autonomous daily probe archiving NASA cosmic imagery and global network infrastructure telemetry.
-**Last Sync:** `2026-12-05 14:47 UTC` • **Status:** `OPERATIONAL` • **Average Latency:** `9.73 ms`
+**Last Sync:** `2026-12-06 14:46 UTC` • **Status:** `OPERATIONAL` • **Average Latency:** `26.34 ms`
 ---
 ## 🌌 Cosmic Observation: Cosmic Observation Offline
-*Catalog Date: 2026-12-05* | *Credits: Deep Space Archive*
+*Catalog Date: 2026-12-06* | *Credits: Deep Space Archive*
 
 <div align="center">
   <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=1200" width="100%" alt="Cosmic Observation Offline" style="border-radius: 8px;" />
@@ -17,13 +17,13 @@
 ```text
 ENDPOINT TARGET        | HOST             | LATENCY    | TELEMETRY  | STATUS
 ───────────────────────────────────────────────────────────────────────────
-Cloudflare DNS         | 1.1.1.1          |   5.58 ms | █░░░░░░░░░ | ONLINE
-Google DNS             | 8.8.8.8          |   5.36 ms | █░░░░░░░░░ | ONLINE
-Quad9 DNS              | 9.9.9.9          |   5.07 ms | █░░░░░░░░░ | ONLINE
-GitHub Core            | github.com       |  13.11 ms | █░░░░░░░░░ | ONLINE
-AWS Cloud              | aws.amazon.com   |  19.55 ms | █░░░░░░░░░ | ONLINE
+Cloudflare DNS         | 1.1.1.1          |   6.12 ms | █░░░░░░░░░ | ONLINE
+Google DNS             | 8.8.8.8          |   6.00 ms | █░░░░░░░░░ | ONLINE
+Quad9 DNS              | 9.9.9.9          |   5.38 ms | █░░░░░░░░░ | ONLINE
+GitHub Core            | github.com       |   9.12 ms | █░░░░░░░░░ | ONLINE
+AWS Cloud              | aws.amazon.com   | 105.07 ms | ███████░░░ | ONLINE
 ───────────────────────────────────────────────────────────────────────────
-Probe Execution: GitHub Actions Runner (Ubuntu) • Average RTT: 9.73 ms
+Probe Execution: GitHub Actions Runner (Ubuntu) • Average RTT: 26.34 ms
 ```
 
 ---
